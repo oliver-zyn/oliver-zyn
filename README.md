@@ -9,13 +9,13 @@ Sou desenvolvedor fullstack. Trabalho com C# e .NET e com o ecossistema JavaScri
 | Projeto | O que é | Stack | Links |
 | --- | --- | --- | --- |
 | **Setupscape** | Monte o setup dos sonhos num quarto 3D | Next.js, React Three Fiber, TypeScript | [Código](https://github.com/oliver-zyn/setupscape) |
-| **Synapse** | Sistema RAG corporativo: perguntas sobre os documentos da empresa | Next.js, TypeScript, PostgreSQL, OpenAI | [Código](https://github.com/oliver-zyn/chatbot-tcc-rag) · [Demo](https://chatbot-tcc-rag.vercel.app) |
+| **Synapse** | Sistema RAG corporativo: perguntas sobre os documentos da empresa | Next.js, TypeScript, PostgreSQL, OpenAI | [Código](https://github.com/oliver-zyn/chatbot-tcc-rag) · [Demo](https://chatbot-tcc-rag.vercel.app) (com login) |
 | **DataDefender** | Remove metadados de imagens e PDFs no navegador, sem upload | React, TypeScript, Vite | [Código](https://github.com/oliver-zyn/datadefender) · [Demo](https://data-defender.netlify.app) |
 | **NightyVFX** | Portfólio de uma editora de vídeo, feito para cliente | Next.js, TypeScript, Tailwind CSS | [Código](https://github.com/oliver-zyn/nighty-portfolio) |
-| **Aureus Agency** | Landing page da agência Aureus Agency | Next.js, TypeScript, Tailwind CSS | [Código](https://github.com/oliver-zyn/aureus-agency-v2) · [Demo](https://aureus-agency-v2.vercel.app) |
+| **Aureus Agency** | Landing page de uma agência de marketing, feita para cliente | Next.js, TypeScript, Tailwind CSS | [Código](https://github.com/oliver-zyn/aureus-agency-v2) · [Demo](https://aureus-agency-v2.vercel.app) |
 | **Trackdle** | Jogo diário: adivinhe o álbum pelo trecho de áudio | Node.js, Express, JavaScript | [Código](https://github.com/oliver-zyn/trackdle) |
 
-### 🛠 Stack
+### 🛠️ Stack
 
 <p>
   <img alt="C#" title="C#" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg">
