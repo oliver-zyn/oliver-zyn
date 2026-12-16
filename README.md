@@ -34,4 +34,7 @@ Sou desenvolvedor fullstack. Trabalho com C# e .NET e com o ecossistema JavaScri
   <a href="mailto:olivermayer15@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-<img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/oliver-zyn/oliver-zyn/output/github-contribution-grid-snake-dark.svg?palette=github-dark">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oliver-zyn/oliver-zyn/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Cobrinha percorrendo o gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/oliver-zyn/oliver-zyn/output/github-contribution-grid-snake.svg">
+</picture>
