@@ -1,12 +1,19 @@
 ## Olá, sou o Oliver 👋
 
-- 💻 Desenvolvedor Fullstack
+Sou desenvolvedor fullstack. Trabalho com C# e .NET e com o ecossistema JavaScript: TypeScript, React, Next.js e Node.js.
 
-- 🌐 Next.js | React | Typescript | Node | C# | .NET
+🌐 Portfólio: [oliverzyn.com](https://oliverzyn.com) ([código](https://github.com/oliver-zyn/my-portfolio))
 
-- 📂 Meu portfólio: <a href="https://oliverzyn.com" target="_blank">oliverzyn.com</a>
+### 🚀 Projetos
 
-<br>
+| Projeto | O que é | Stack | Links |
+| --- | --- | --- | --- |
+| **Setupscape** | Monte o setup dos sonhos num quarto 3D | Next.js, React Three Fiber, TypeScript | [Código](https://github.com/oliver-zyn/setupscape) |
+| **Synapse** | Sistema RAG corporativo: perguntas sobre os documentos da empresa | Next.js, TypeScript, PostgreSQL, OpenAI | [Código](https://github.com/oliver-zyn/chatbot-tcc-rag) · [Demo](https://chatbot-tcc-rag.vercel.app) |
+| **DataDefender** | Remove metadados de imagens e PDFs no navegador, sem upload | React, TypeScript, Vite | [Código](https://github.com/oliver-zyn/datadefender) · [Demo](https://data-defender.netlify.app) |
+| **NightyVFX** | Portfólio de uma editora de vídeo, feito para cliente | Next.js, TypeScript, Tailwind CSS | [Código](https://github.com/oliver-zyn/nighty-portfolio) |
+| **Aureus Agency** | Landing page da agência Aureus Agency | Next.js, TypeScript, Tailwind CSS | [Código](https://github.com/oliver-zyn/aureus-agency-v2) · [Demo](https://aureus-agency-v2.vercel.app) |
+| **Trackdle** | Jogo diário: adivinhe o álbum pelo trecho de áudio | Node.js, Express, JavaScript | [Código](https://github.com/oliver-zyn/trackdle) |
 
 ### 🛠 Tecnologias e Ferramentas
 
