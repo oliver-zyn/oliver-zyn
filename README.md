@@ -15,18 +15,16 @@ Sou desenvolvedor fullstack. Trabalho com C# e .NET e com o ecossistema JavaScri
 | **Aureus Agency** | Landing page da agência Aureus Agency | Next.js, TypeScript, Tailwind CSS | [Código](https://github.com/oliver-zyn/aureus-agency-v2) · [Demo](https://aureus-agency-v2.vercel.app) |
 | **Trackdle** | Jogo diário: adivinhe o álbum pelo trecho de áudio | Node.js, Express, JavaScript | [Código](https://github.com/oliver-zyn/trackdle) |
 
-### 🛠 Tecnologias e Ferramentas
+### 🛠 Stack
 
-<div style="display: inline_block">
-  <img align="center" alt="NEXTJS" height="25" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg">
-  <img align="center" alt="REACT" height="25" width="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="TS" height="25" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-  <img align="center" alt="NODE" height="25" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img align="center" alt="CSHARP" height="25" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
-  <img align="center" alt="DOT-NET" height="25" width="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />
-</div>
-
-<br>
+<p>
+  <img alt="C#" title="C#" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg">
+  <img alt=".NET" title=".NET" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg">
+  <img alt="TypeScript" title="TypeScript" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg">
+  <img alt="React" title="React" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg">
+  <img alt="Next.js" title="Next.js" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg">
+  <img alt="Node.js" title="Node.js" height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg">
+</p>
 
 ### 📞 Contate-me
 
